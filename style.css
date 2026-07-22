@@ -8,7 +8,7 @@
 html, body {
   height: 100%;
   width: 100%;
-  background-color: #111;
+  background:#f5f7fb;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -19,8 +19,8 @@ main
 {
   height: 95%;
   width:  90%;
-  background-color: rgba(245, 245, 245, 0.451);
-  border-radius:25px;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);  border-radius:25px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -67,8 +67,9 @@ form button{
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  background-color: #111;
-  color: #fff;
+    background:white;
+    color:#222;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
   border-radius: 12px;
   padding: 15px 25px;
 }
@@ -157,7 +158,8 @@ form button{
   width: 100%;
   align-items: center;
   justify-content: space-between;
-    background-color: #111111a4;
+        background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
     padding: 10px 20px;
     border-radius: 10px;
 }
@@ -167,6 +169,7 @@ form button{
   justify-content: space-between;
   align-items: center;
   gap: 10px;
+  
 }
 input
 {
@@ -187,8 +190,8 @@ input
   padding: 8px 15px;
   border: none;
   border-radius: 8px;
-  color: #fff;
-  background-color: #111;
+      background:#e5e7eb;
+    color:#222;
   font-weight: bold;
   cursor: pointer;
   font-size: 16px;
@@ -199,8 +202,8 @@ input
   justify-content: space-between;
   align-items: center;
   gap: 30px;
-  color: #fff;
-  background-color: #111;
+      background:#f3f4f6;
+    color:#222;
     padding: 8px 15px;
   border-radius: 10px;
   font-weight: bold;
@@ -230,7 +233,8 @@ input
 }
 .footer
 {
-  background-color: grey;
+      background:white;
+    box-shadow:0 -5px 15px rgba(0,0,0,.08);
   padding: 20px 30px;
   width: 90%;
   border-radius: 10px;
@@ -285,11 +289,7 @@ input
     border-radius: 10px;
 }
 
-.toggle
-{
-  
-  position: relative;
-}
+
 .place
 {
   width: 40px;
@@ -297,18 +297,98 @@ input
   background-color: #fff;
   border-radius: 50px;
 }
-.ball
-{
-  height: 20px;
-  width: 20px;
-  border: none;
-  position: absolute;
-  background-color: green;
-  border-radius: 50%;
-  top: 0; 
+.toggle{
+
+    width:45px;
+    height:22px;
+
+    background:white;
+
+    border-radius:50px;
+
+    position:relative;
+
+    cursor:pointer;
+
+}
+
+.ball{
+
+    width:18px;
+    height:18px;
+
+    position:absolute;
+
+    top:2px;
+    left:2px;
+
+    border-radius:50%;
+
+    background:green;
+
+    transition:.3s;
+
 }
 .drkbtn
 {
   background-color: #111;
   color: #fff;
+}
+
+body.dark{
+    background:#111;
+}
+
+body.dark main{
+    background:#222;
+}
+
+body.dark h1{
+    color:white;
+}
+
+body.dark .tools{
+    background:#333;
+}
+
+body.dark .tool-status{
+    background:#111;
+    color:white;
+}
+
+body.dark #tbtn{
+    background:#111;
+    color:white;
+}
+
+body.dark .task-manager{
+    background:#111;
+    color:white;
+}
+
+body.dark .footer{
+    background:#333;
+}
+
+body.dark input{
+    background:#2d2d2d;
+    color:white;
+}
+
+body.dark input::placeholder{
+    color:#ccc;
+}
+
+body.dark select{
+    background:#2d2d2d;
+    color:white;
+}
+
+body.dark .upd-card{
+    background:#333;
+    color:white;
+}
+
+body.dark .drkbtn{
+    background:#333;
 }

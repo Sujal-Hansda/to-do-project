@@ -25,8 +25,7 @@ let updateIndex = null;
 const formDiv = document.querySelector(".formDiv")
 const updateCard = document.querySelector(".upd-card");
 
-const taskArr = JSON.parse(localStorage.getItem("tasks"));
-
+const taskArr = JSON.parse(localStorage.getItem("tasks")) || [];
 
 const ui  = (arr)=>
 {
@@ -211,18 +210,21 @@ grp2.addEventListener("click",()=>
     updateCounts();
 })
 
-let isDark = false;
+let isDark = true;
 
 grp3.addEventListener("click", () => {
 
     isDark = !isDark;
 
-    if (isDark) {
-        ball.style.left = "30px";
-        document.body.style.background = "black";
-    } else {
-        ball.style.left = "3px";
-        document.body.style.background = "white";
+    if(isDark)
+    {
+        document.body.classList.add("dark");
+        ball.style.transform = "translateX(20px)";
+    }
+    else
+    {
+        document.body.classList.remove("dark");
+        ball.style.transform = "translateX(0)";
     }
 
 });
