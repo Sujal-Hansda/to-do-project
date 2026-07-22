@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Enter Your Task Here</h1>
+    <div class="form">
+      <form action="">
+        <input type="text"  placeholder="Enter your Task">
+        <select name="" id="category" class="cat">
+          <option  value="">Select Category</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Study">Study</option>
+          <option value="Shopping">Shopping</option>
+        </select>
+        <button>Add Task</button>
+      </form>
+    </div>
+      <div class="tools">
+        <div class="tool-search">
+          <i class="ri-search-line"></i>
+    <input type="text" id="search" placeholder="Search tasks...">
+        </div>
+        
+    <div class="tool-btns">
+      <button class="all" id="tbtn">All</button>
+      <button class="pen" id="tbtn">Pending</button>
+      <button class="com" id="tbtn">Completed</button>
+    </div>
+    <div class="tool-status">
+      <p>Total: <span id="s1"> 5</span> </p>
+      <p>Completed: <span id="s2"> 2</span> </p>
+      <p>Pending:<span id="s3"> 3</span> </p>
+    </div>
+  </div>
+    <div class="tasks">
+    </div>
+  </main>
+
+      <div class="upd-card">
+      <h1>Update Task</h1>
+      <input type="text" id="updateInput" placeholder="Enter Your Task Here">
+              <select name="" id="updateCategory" class="cat">
+          <option  value="">Select Category</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Study">Study</option>
+          <option value="Shopping">Shopping</option>
+          </select>
+          <div>
+            <button class="submit">Submit</button >
+          <button class="cancel">Cancel</button >
+          </div>
+    </div>
+    <div class="footer">
+      <div class="grp1">
+        <i class="ri-delete-bin-line"></i>
+      <button class="clrall" id="footer-btn">Clear Completed</button>
+      </div>
+      <div class="footer-grp">
+        <div class="grp2">
+          <i class="ri-delete-bin-line"></i>
+        <button class="del" id="footer-btn">Delete All</button>
+        </div>
+        <div class="grp3">
+          <i class="ri-moon-fill"></i>
+          <button class="drkbtn" id="footer-btn">Dark Mode</button>
+          <div class="toggle">
+            <div class="place"></div>
+            <div class="ball"></div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
