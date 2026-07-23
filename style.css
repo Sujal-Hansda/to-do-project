@@ -6,14 +6,19 @@
 }
 
 html, body {
-  height: 100%;
-  width: 100%;
-  background:#f5f7fb;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #111;
+}
+body{
+  padding-top: 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start; /* instead of space-between */
+    gap:20px;
 }
 main
 {
@@ -43,7 +48,7 @@ input
   padding: 8px 20px;
   padding-right: 40px;
   border-radius: 10px;
-  border: none;
+  border: 1px solid rgba(0, 0, 0, 0.214);
   outline: none;
   font-size: 16px;
 }
@@ -104,16 +109,18 @@ form button{
 {
    color: #111;
   padding: 10px 15px; 
-  border: none;
+    border: 1px solid rgba(0, 0, 0, 0.214);
+
   border-radius: 15px;
   cursor: pointer; 
   padding: 10px 15px;
+
 }
 .complete
 {
    padding: 12px 20px;
   border-radius: 10px;
-  background-color: rgba(255, 255, 0, 0.79);
+  background-color: #ffc93c;
   color: #fff;
   border: none;
   cursor: pointer;
@@ -219,7 +226,7 @@ input
 }
 #s3
 {
-  color:yellow ;
+  color:#fdc57b;
 }
 .tool-search
 {
@@ -390,5 +397,5 @@ body.dark .upd-card{
 }
 
 body.dark .drkbtn{
-    background:#333;
+    background:#111;
 }
